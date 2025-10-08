@@ -9,11 +9,11 @@ const DataCard = ({ item }) => {
         <img
           src={item.image}
           alt={item.title}
-          className="w-full h-50 object-cover p-1 rounded-xl"
+          className="w-full h-50 object-cover p-1  border-b"
         />
 
 
-        <div className="p-4">
+        <div className="p-4 ">
           <h3 className="text-sm font-semibold mb-2">{item.title}</h3>
 
 

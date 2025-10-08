@@ -35,14 +35,14 @@ const Installation = () => {
 
     <div className="max-w-5xl mx-auto px-4 py-10">
       {/* Header */}
-      <div className="text-center mb-8 border border-dotted border-gray-300 rounded-md py-6">
+      <div className="text-center mb-8 border border-dotted border-gray-400 rounded-md py-6">
         <h1 className="text-3xl font-bold text-gray-800">Your Installed Apps</h1>
         <p className="text-gray-500 mt-1">
           Explore All Trending Apps on the Market developed by us
         </p>
       </div>
 
-      <div className="border border-dotted border-gray-300 rounded-md p-5">
+      <div className="border border-dotted border-gray-400 rounded-md p-5">
 
         <div className="flex justify-between items-center mb-4">
           <h2 className="text-lg font-semibold text-gray-700">{savedList.length} Apps Found</h2>
@@ -54,7 +54,7 @@ const Installation = () => {
           </select>
 
         </div>
-        {/* {savedList.length > 0 ? ( */}
+        {savedList.length > 0 ? (
           <div>
           {
             handleSort.map((app) => (
@@ -88,10 +88,12 @@ const Installation = () => {
             ))
           }
           </div>
+        )
          
-        {/* : (
+         : (
+          
           <p className="text-center text-gray-500">No apps installed yet.</p>
-        )} */}
+        )} 
 
       </div>
     </div>
