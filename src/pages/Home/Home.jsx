@@ -13,7 +13,7 @@ const Home = () => {
 
     return (
         <div>
-            <div className='text-center mt-10'>
+            <div className='text-center mt-10 flex items-center flex-col'>
                 <h1 className='text-4xl'>We Build <br /> <span className='text-[#632EE3]'>Productive</span> Apps</h1>
                 <h1 className='max-w-[800px] mt-5'>At HERO.IO , we craft innovative apps designed to make everyday life simpler, smarter, and more exciting.Our goal is to turn your ideas into digital experiences that truly make an impact.</h1>
                 <div className="flex justify-center mt-5 gap-4">

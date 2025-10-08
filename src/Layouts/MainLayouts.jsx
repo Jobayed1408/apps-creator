@@ -8,7 +8,7 @@ const MainLayouts = () => {
     return (
         <div className="flex flex-col min-h-screen bg-gray-100">
             <Navbar />
-            <main className="flex-1  mx-auto max-w-[1180px]">
+            <main className="flex-1  mx-auto  max-w-screen-xl w-full px-4 md:px-8 lg:px-12 py-4 md:py-8 lg:py-12 ">
             <Toaster position="top-right" reverseOrder={false} />
                 <Outlet />
             </main>

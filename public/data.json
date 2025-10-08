@@ -1,291 +1,290 @@
 [
-    {
-      "id": 1,
-      "image": "https://i.ibb.co/Zm4SRj3/fittrack.jpg",
-      "title": "FitTrack: Workout & Health",
-      "companyName": "ActiveWell Ltd",
-      "description": "FitTrack is your personal fitness companion designed to help you achieve your health goals. It tracks workouts, sleep, and nutrition while providing personalized recommendations. The app features AI-based calorie tracking and step counting. You can join community challenges and earn badges for consistency. FitTrack seamlessly syncs with smartwatches for real-time updates.",
-      "size": 84,
-      "reviews": 125000,
-      "ratingAvg": 4.7,
-      "downloads": 5000000,
-      "ratings": [
-        { "name": "1 star", "count": 3500 },
-        { "name": "2 star", "count": 4200 },
-        { "name": "3 star", "count": 9800 },
-        { "name": "4 star", "count": 32000 },
-        { "name": "5 star", "count": 76000 }
-      ]
-    },
-    {
-      "id": 2,
-      "image": "https://i.ibb.co/zXzq0nC/learnhub.jpg",
-      "title": "LearnHub: Study Smarter",
-      "companyName": "BrightMind Education",
-      "description": "LearnHub is an all-in-one study platform for students of all ages. It offers video lessons, flashcards, and quizzes to make learning interactive. Users can join study groups, track their progress, and get daily motivation. The app supports offline learning and customizable study plans. LearnHub is ideal for students preparing for exams or self-learners expanding knowledge.",
-      "size": 91,
-      "reviews": 98000,
-      "ratingAvg": 4.5,
-      "downloads": 4300000,
-      "ratings": [
-        { "name": "1 star", "count": 2800 },
-        { "name": "2 star", "count": 4100 },
-        { "name": "3 star", "count": 7300 },
-        { "name": "4 star", "count": 27000 },
-        { "name": "5 star", "count": 57000 }
-      ]
-    },
-    {
-      "id": 3,
-      "image": "https://i.ibb.co/jkDkSt7/foodie.jpg",
-      "title": "FoodieSnap: Recipe Book",
-      "companyName": "TastyWave Co.",
-      "description": "FoodieSnap brings you thousands of delicious recipes from all around the world. You can search by ingredients, cuisine, or dietary preferences. The app provides step-by-step cooking videos and meal planners. It includes calorie information and lets you create grocery lists automatically. Perfect for home cooks, beginners, and food lovers looking for inspiration.",
-      "size": 72,
-      "reviews": 86000,
-      "ratingAvg": 4.4,
-      "downloads": 3900000,
-      "ratings": [
-        { "name": "1 star", "count": 3500 },
-        { "name": "2 star", "count": 4700 },
-        { "name": "3 star", "count": 8400 },
-        { "name": "4 star", "count": 26000 },
-        { "name": "5 star", "count": 44000 }
-      ]
-    },
-    {
-      "id": 4,
-      "image": "https://i.ibb.co/6nmW8Sr/travelgo.jpg",
-      "title": "TravelGo: Explore & Plan",
-      "companyName": "WanderWorld Inc.",
-      "description": "TravelGo makes trip planning effortless and fun. Discover trending destinations, book hotels, and create personalized itineraries. The app uses AI to recommend attractions based on your travel style. Offline maps and expense tracking make your journey smooth. Share your travel stories and get inspiration from global travelers. TravelGo turns dream vacations into reality.",
-      "size": 110,
-      "reviews": 64000,
-      "ratingAvg": 4.6,
-      "downloads": 3100000,
-      "ratings": [
-        { "name": "1 star", "count": 2100 },
-        { "name": "2 star", "count": 3000 },
-        { "name": "3 star", "count": 5800 },
-        { "name": "4 star", "count": 19000 },
-        { "name": "5 star", "count": 34000 }
-      ]
-    },
-    {
-      "id": 5,
-      "image": "https://i.ibb.co/tBJQ5Mg/petcare.jpg",
-      "title": "PawBuddy: Pet Care",
-      "companyName": "HappyTail Studio",
-      "description": "PawBuddy helps you keep your pets healthy and happy. Track vaccinations, schedule vet appointments, and get grooming reminders. The app also identifies pet breeds and provides care tips for each. Its built-in community allows pet owners to share experiences and photos. Whether you own cats, dogs, or exotic pets, PawBuddy makes pet parenting easy.",
-      "size": 64,
-      "reviews": 52000,
-      "ratingAvg": 4.5,
-      "downloads": 2400000,
-      "ratings": [
-        { "name": "1 star", "count": 1800 },
-        { "name": "2 star", "count": 2600 },
-        { "name": "3 star", "count": 4900 },
-        { "name": "4 star", "count": 15500 },
-        { "name": "5 star", "count": 27100 }
-      ]
-    },
-    {
-      "id": 6,
-      "image": "https://i.ibb.co/BCqZt7S/safeguard.jpg",
-      "title": "SafeGuard: Security Lock",
-      "companyName": "CyberNova Labs",
-      "description": "SafeGuard keeps your data and apps secure with advanced encryption. It allows users to lock apps, hide photos, and scan for malware. The app offers fingerprint protection and an intruder selfie feature. You can monitor permissions and get privacy alerts instantly. SafeGuard ensures your digital life stays protected and private at all times.",
-      "size": 58,
-      "reviews": 112000,
-      "ratingAvg": 4.8,
-      "downloads": 7200000,
-      "ratings": [
-        { "name": "1 star", "count": 3000 },
-        { "name": "2 star", "count": 3600 },
-        { "name": "3 star", "count": 8100 },
-        { "name": "4 star", "count": 30000 },
-        { "name": "5 star", "count": 67500 }
-      ]
-    },
-    {
-      "id": 7,
-      "image": "https://i.ibb.co/qspKMP1/moneywise.jpg",
-      "title": "MoneyWise: Expense Tracker",
-      "companyName": "SmartFinance Apps",
-      "description": "MoneyWise helps you manage your finances with ease. It automatically categorizes your expenses and provides detailed monthly reports. You can set budgets, track bills, and visualize spending through charts. The app supports multi-currency and cloud sync options. With AI-based insights, MoneyWise guides you toward better savings and smarter decisions.",
-      "size": 69,
-      "reviews": 134000,
-      "ratingAvg": 4.6,
-      "downloads": 6800000,
-      "ratings": [
-        { "name": "1 star", "count": 4100 },
-        { "name": "2 star", "count": 5100 },
-        { "name": "3 star", "count": 9100 },
-        { "name": "4 star", "count": 32000 },
-        { "name": "5 star", "count": 83000 }
-      ]
-    },
-    {
-      "id": 8,
-      "image": "https://i.ibb.co/nDdpR5R/sleepwell.jpg",
-      "title": "SleepWell: Relax & Track",
-      "companyName": "DreamSync Studio",
-      "description": "SleepWell improves your sleep through guided meditations, relaxing sounds, and smart tracking. It analyzes your sleep cycles and provides personalized suggestions. The app includes white noise, bedtime stories, and breathing exercises. Its AI detects snoring and sleep interruptions. With daily insights, SleepWell helps you wake up refreshed and energetic.",
-      "size": 82,
-      "reviews": 79000,
-      "ratingAvg": 4.7,
-      "downloads": 3100000,
-      "ratings": [
-        { "name": "1 star", "count": 2100 },
-        { "name": "2 star", "count": 2500 },
-        { "name": "3 star", "count": 6200 },
-        { "name": "4 star", "count": 19000 },
-        { "name": "5 star", "count": 49200 }
-      ]
-    },
-    {
-      "id": 9,
-      "image": "https://i.ibb.co/zsbncjk/bookmate.jpg",
-      "title": "BookMate: Read & Listen",
-      "companyName": "WordFlow Apps",
-      "description": "BookMate is a digital reading platform offering thousands of ebooks and audiobooks. Users can save favorites, read offline, and switch between reading and listening modes. The app personalizes recommendations based on your interests. BookMate’s clean design and dark mode make reading comfortable day or night. A must-have for book lovers everywhere.",
-      "size": 88,
-      "reviews": 93000,
-      "ratingAvg": 4.5,
-      "downloads": 4200000,
-      "ratings": [
-        { "name": "1 star", "count": 3100 },
-        { "name": "2 star", "count": 3900 },
-        { "name": "3 star", "count": 7200 },
-        { "name": "4 star", "count": 27000 },
-        { "name": "5 star", "count": 51800 }
-      ]
-    },
-    {
-      "id": 10,
-      "image": "https://i.ibb.co/fn9MWXZ/weatherpro.jpg",
-      "title": "WeatherPro 360",
-      "companyName": "SkyTrackers Tech",
-      "description": "WeatherPro 360 gives you accurate forecasts, radar maps, and severe weather alerts. It provides real-time temperature, air quality, and UV index data. You can customize widgets and track multiple cities worldwide. The app’s AI weather assistant provides travel tips based on conditions. Whether it’s rain or shine, WeatherPro keeps you prepared.",
-      "size": 60,
-      "reviews": 87000,
-      "ratingAvg": 4.6,
-      "downloads": 5000000,
-      "ratings": [
-        { "name": "1 star", "count": 2900 },
-        { "name": "2 star", "count": 3500 },
-        { "name": "3 star", "count": 6800 },
-        { "name": "4 star", "count": 23000 },
-        { "name": "5 star", "count": 50800 }
-      ]
-    },
-    {
-      "id": 11,
-      "image": "https://i.ibb.co/NFSVr0J/langify.jpg",
-      "title": "Langify: Language Learning",
-      "companyName": "GlobalMind Studio",
-      "description": "Langify is your ultimate language learning assistant. It combines interactive lessons, AI chatbots, and pronunciation training. Users can practice with native speakers and earn rewards for consistency. The app offers over 40 languages and tracks your daily progress. Langify makes mastering a new language fun, personalized, and efficient.",
-      "size": 103,
-      "reviews": 115000,
-      "ratingAvg": 4.8,
-      "downloads": 8900000,
-      "ratings": [
-        { "name": "1 star", "count": 4000 },
-        { "name": "2 star", "count": 4800 },
-        { "name": "3 star", "count": 8700 },
-        { "name": "4 star", "count": 31000 },
-        { "name": "5 star", "count": 66500 }
-      ]
-    },
-    {
-      "id": 12,
-      "image": "https://i.ibb.co/jrDN2C9/musicflow.jpg",
-      "title": "MusicFlow: Stream & Discover",
-      "companyName": "TuneLabs Inc.",
-      "description": "MusicFlow lets you stream your favorite songs and discover new artists every day. It features curated playlists, mood-based radio, and offline downloads. The app learns your taste and personalizes recommendations. With high-quality audio and a sleek interface, it’s perfect for all music lovers. MusicFlow brings rhythm to your daily life.",
-      "size": 95,
-      "reviews": 210000,
-      "ratingAvg": 4.7,
-      "downloads": 15000000,
-      "ratings": [
-        { "name": "1 star", "count": 7200 },
-        { "name": "2 star", "count": 8200 },
-        { "name": "3 star", "count": 12400 },
-        { "name": "4 star", "count": 45000 },
-        { "name": "5 star", "count": 137200 }
-      ]
-    },
-    {
-      "id": 13,
-      "image": "https://i.ibb.co/1XbR0zj/focusmate.jpg",
-      "title": "FocusMate: Productivity Timer",
-      "companyName": "MindWorks Digital",
-      "description": "FocusMate helps you stay productive with the Pomodoro technique. It allows customizable work sessions and detailed time reports. The app blocks distractions and motivates you through focus challenges. Integration with Google Tasks makes it perfect for professionals and students. FocusMate is your digital accountability partner for better results every day.",
-      "size": 54,
-      "reviews": 62000,
-      "ratingAvg": 4.5,
-      "downloads": 2700000,
-      "ratings": [
-        { "name": "1 star", "count": 1900 },
-        { "name": "2 star", "count": 2300 },
-        { "name": "3 star", "count": 5200 },
-        { "name": "4 star", "count": 16000 },
-        { "name": "5 star", "count": 36600 }
-      ]
-    },
-    {
-      "id": 14,
-      "image": "https://i.ibb.co/6bK6x2D/cleanmax.jpg",
-      "title": "CleanMax: Phone Booster",
-      "companyName": "TechOptimize Labs",
-      "description": "CleanMax keeps your Android device fast and smooth. It clears junk files, optimizes RAM, and improves battery performance. The app includes CPU cooling and real-time temperature monitoring. You can schedule automatic cleaning for better performance. CleanMax is lightweight, user-friendly, and trusted by millions for mobile optimization.",
-      "size": 48,
-      "reviews": 187000,
-      "ratingAvg": 4.4,
-      "downloads": 12000000,
-      "ratings": [
-        { "name": "1 star", "count": 5800 },
-        { "name": "2 star", "count": 6700 },
-        { "name": "3 star", "count": 9800 },
-        { "name": "4 star", "count": 44000 },
-        { "name": "5 star", "count": 121700 }
-      ]
-    },
-    {
-      "id": 15,
-      "image": "https://i.ibb.co/Gs1sN0F/mindzone.jpg",
-      "title": "MindZone: Meditation & Calm",
-      "companyName": "Serenity Apps",
-      "description": "MindZone brings peace to your mind with guided meditations, relaxing sounds, and daily mindfulness practices. It includes sleep music, focus modes, and stress relief exercises. The app tracks your mental health journey and provides reminders for calm breaks. MindZone’s minimal design makes it ideal for anyone seeking balance and clarity.",
-      "size": 78,
-      "reviews": 101000,
-      "ratingAvg": 4.7,
-      "downloads": 5200000,
-      "ratings": [
-        { "name": "1 star", "count": 2600 },
-        { "name": "2 star", "count": 3400 },
-        { "name": "3 star", "count": 7300 },
-        { "name": "4 star", "count": 22000 },
-        { "name": "5 star", "count": 65800 }
-      ]
-    },
-    {
-      "id": 16,
-      "image": "https://i.ibb.co/yy5rzZj/greenlife.jpg",
-      "title": "GreenLife: Plant Care",
-      "companyName": "EcoGrow Apps",
-      "description": "GreenLife helps you take care of your plants like a pro. You can identify plant species, get watering reminders, and diagnose problems using photo recognition. The app also offers growth tracking with weekly tips for better care. Its AI advisor detects light and humidity levels through your phone sensors. GreenLife is perfect for both new plant lovers and experienced gardeners.",
-      "size": 66,
-      "reviews": 77000,
-      "ratingAvg": 4.6,
-      "downloads": 2600000,
-      "ratings": [
-        { "name": "1 star", "count": 2500 },
-        { "name": "2 star", "count": 3200 },
-        { "name": "3 star", "count": 6400 },
-        { "name": "4 star", "count": 20000 },
-        { "name": "5 star", "count": 45000 }
-      ]
-    }
-  ]
-  
+  {
+    "id": 1,
+    "image": "https://i.ibb.co.com/fzZDhJw6/img1.jpg",
+    "title": "Forest: Focus for Productivity",
+    "companyName": "SeekGrowth Ltd",
+    "description": "Forest helps you stay focused and beat phone addiction. Plant virtual trees that grow while you work — leave the app and your tree dies. Earn coins to unlock new tree species and track your daily focus stats. Ideal for students, professionals, and anyone who wants to boost productivity through mindfulness.",
+    "size": 65,
+    "reviews": 120000,
+    "ratingAvg": 4.8,
+    "downloads": 7000000,
+    "ratings": [
+      { "name": "1 star", "count": 2100 },
+      { "name": "2 star", "count": 3300 },
+      { "name": "3 star", "count": 5900 },
+      { "name": "4 star", "count": 27000 },
+      { "name": "5 star", "count": 82000 }
+    ]
+  },
+  {
+    "id": 2,
+    "image": "https://i.ibb.co.com/j92nLLhW/img2.webp",
+    "title": "Notion – Notes, Projects, Docs",
+    "companyName": "Notion Labs",
+    "description": "Notion is an all-in-one workspace for notes, tasks, databases, and wikis. Use it to organize your life, plan projects, or collaborate with your team. Its powerful templates and drag-and-drop interface make it perfect for both personal and professional use.",
+    "size": 120,
+    "reviews": 180000,
+    "ratingAvg": 4.7,
+    "downloads": 15000000,
+    "ratings": [
+      { "name": "1 star", "count": 4200 },
+      { "name": "2 star", "count": 5300 },
+      { "name": "3 star", "count": 8700 },
+      { "name": "4 star", "count": 34000 },
+      { "name": "5 star", "count": 130000 }
+    ]
+  },
+  {
+    "id": 3,
+    "image": "https://i.ibb.co.com/01f838N/img3.png",
+    "title": "Calm: Sleep, Meditate, Relax",
+    "companyName": "Calm.com, Inc.",
+    "description": "Calm helps you reduce stress, sleep better, and live mindfully. Enjoy guided meditations, breathing programs, and relaxing music. The app features sleep stories narrated by soothing voices and daily mental wellness reminders.",
+    "size": 97,
+    "reviews": 260000,
+    "ratingAvg": 4.9,
+    "downloads": 22000000,
+    "ratings": [
+      { "name": "1 star", "count": 3800 },
+      { "name": "2 star", "count": 4200 },
+      { "name": "3 star", "count": 9300 },
+      { "name": "4 star", "count": 42000 },
+      { "name": "5 star", "count": 200000 }
+    ]
+  },
+  {
+    "id": 4,
+    "image": "https://i.ibb.co.com/nqSnGH0G/img4.webp",
+    "title": "Duolingo - Language Lessons",
+    "companyName": "Duolingo Inc.",
+    "description": "Duolingo makes learning languages fun and addictive. Practice speaking, reading, listening, and writing with quick lessons. Earn points and unlock new levels while improving your fluency in over 40 languages.",
+    "size": 80,
+    "reviews": 980000,
+    "ratingAvg": 4.7,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 15000 },
+      { "name": "2 star", "count": 24000 },
+      { "name": "3 star", "count": 51000 },
+      { "name": "4 star", "count": 180000 },
+      { "name": "5 star", "count": 720000 }
+    ]
+  },
+  {
+    "id": 5,
+    "image": "https://i.ibb.co.com/pjq5kCjM/img5.png",
+    "title": "Spotify: Music and Podcasts",
+    "companyName": "Spotify AB",
+    "description": "Spotify gives you access to millions of songs and podcasts for free. Create playlists, share music, and discover new artists every day. Upgrade to Premium for offline listening and ad-free experience.",
+    "size": 92,
+    "reviews": 2500000,
+    "ratingAvg": 4.8,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 52000 },
+      { "name": "2 star", "count": 68000 },
+      { "name": "3 star", "count": 120000 },
+      { "name": "4 star", "count": 480000 },
+      { "name": "5 star", "count": 1800000 }
+    ]
+  },
+  {
+    "id": 6,
+    "image": "https://i.ibb.co.com/qYNkwTrb/img6.jpg",
+    "title": "Canva: Design, Photo & Video",
+    "companyName": "Canva Pty Ltd",
+    "description": "Canva makes graphic design simple for everyone. Create social media posts, videos, resumes, and presentations using ready-made templates. Drag-and-drop tools let you design anything effortlessly.",
+    "size": 110,
+    "reviews": 1450000,
+    "ratingAvg": 4.8,
+    "downloads": 300000000,
+    "ratings": [
+      { "name": "1 star", "count": 40000 },
+      { "name": "2 star", "count": 52000 },
+      { "name": "3 star", "count": 95000 },
+      { "name": "4 star", "count": 340000 },
+      { "name": "5 star", "count": 1050000 }
+    ]
+  },
+  {
+    "id": 7,
+    "image": "https://i.ibb.co.com/sJJ5BqsW/img7.webp",
+    "title": "Headspace: Mindful Meditation",
+    "companyName": "Headspace Health",
+    "description": "Headspace guides you to a calmer mind with mindfulness exercises, breathing sessions, and sleepcasts. The app helps manage stress, anxiety, and improves focus through short daily meditations.",
+    "size": 88,
+    "reviews": 780000,
+    "ratingAvg": 4.7,
+    "downloads": 12000000,
+    "ratings": [
+      { "name": "1 star", "count": 8000 },
+      { "name": "2 star", "count": 9200 },
+      { "name": "3 star", "count": 21000 },
+      { "name": "4 star", "count": 70000 },
+      { "name": "5 star", "count": 672000 }
+    ]
+  },
+  {
+    "id": 8,
+    "image": "https://i.ibb.co.com/XfhJp4gx/img8.webp",
+    "title": "Todoist: To-Do List & Planner",
+    "companyName": "Doist Inc.",
+    "description": "Todoist helps you organize your life with task management tools that sync across devices. Add deadlines, priorities, and recurring tasks. The clean interface and powerful productivity analytics keep you on track.",
+    "size": 62,
+    "reviews": 320000,
+    "ratingAvg": 4.6,
+    "downloads": 3500000,
+    "ratings": [
+      { "name": "1 star", "count": 2600 },
+      { "name": "2 star", "count": 3100 },
+      { "name": "3 star", "count": 7800 },
+      { "name": "4 star", "count": 25000 },
+      { "name": "5 star", "count": 280000 }
+    ]
+  },
+  {
+    "id": 9,
+    "image": "https://i.ibb.co.com/jPWL4w95/img9.png",
+    "title": "Trello: Manage Projects",
+    "companyName": "Atlassian Corp",
+    "description": "Trello turns your projects into boards, lists, and cards so you can visually organize work. Collaborate with your team, assign tasks, and automate workflows with Power-Ups and integrations.",
+    "size": 78,
+    "reviews": 410000,
+    "ratingAvg": 4.5,
+    "downloads": 9000000,
+    "ratings": [
+      { "name": "1 star", "count": 5200 },
+      { "name": "2 star", "count": 6300 },
+      { "name": "3 star", "count": 12000 },
+      { "name": "4 star", "count": 39000 },
+      { "name": "5 star", "count": 347000 }
+    ]
+  },
+  {
+    "id": 10,
+    "image": "https://i.ibb.co.com/Ldhs88tc/img10.jpg",
+    "title": "Grammarly: Writing Assistant",
+    "companyName": "Grammarly Inc.",
+    "description": "Grammarly helps you write with confidence. It checks grammar, punctuation, and tone across apps and browsers. With real-time suggestions, Grammarly improves your writing everywhere you type.",
+    "size": 71,
+    "reviews": 980000,
+    "ratingAvg": 4.8,
+    "downloads": 10000000,
+    "ratings": [
+      { "name": "1 star", "count": 8000 },
+      { "name": "2 star", "count": 9500 },
+      { "name": "3 star", "count": 22000 },
+      { "name": "4 star", "count": 65000 },
+      { "name": "5 star", "count": 875000 }
+    ]
+  },
+  {
+    "id": 11,
+    "image": "https://i.ibb.co/NFSVr0J/evernote.jpg",
+    "title": "Evernote: Notes Organizer",
+    "companyName": "Bending Spoons",
+    "description": "Evernote lets you capture ideas, create to-do lists, and scan documents in one place. Sync notes across devices, add tags for organization, and find anything fast with advanced search.",
+    "size": 85,
+    "reviews": 670000,
+    "ratingAvg": 4.4,
+    "downloads": 10000000,
+    "ratings": [
+      { "name": "1 star", "count": 7000 },
+      { "name": "2 star", "count": 8300 },
+      { "name": "3 star", "count": 19000 },
+      { "name": "4 star", "count": 57000 },
+      { "name": "5 star", "count": 579000 }
+    ]
+  },
+  {
+    "id": 12,
+    "image": "https://i.ibb.co/jrDN2C9/zoom.jpg",
+    "title": "Zoom: Online Meetings",
+    "companyName": "Zoom Video Communications",
+    "description": "Zoom connects you instantly through high-quality video, voice, and chat. Host meetings, webinars, and conferences securely. The app supports screen sharing, breakout rooms, and cloud recording.",
+    "size": 105,
+    "reviews": 3500000,
+    "ratingAvg": 4.5,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 40000 },
+      { "name": "2 star", "count": 56000 },
+      { "name": "3 star", "count": 125000 },
+      { "name": "4 star", "count": 600000 },
+      { "name": "5 star", "count": 2700000 }
+    ]
+  },
+  {
+    "id": 13,
+    "image": "https://i.ibb.co/1XbR0zj/teams.jpg",
+    "title": "Microsoft Teams",
+    "companyName": "Microsoft Corporation",
+    "description": "Microsoft Teams is your collaboration hub for chat, video calls, and file sharing. Work seamlessly with Office 365 tools and collaborate securely from anywhere.",
+    "size": 140,
+    "reviews": 4300000,
+    "ratingAvg": 4.6,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 45000 },
+      { "name": "2 star", "count": 55000 },
+      { "name": "3 star", "count": 135000 },
+      { "name": "4 star", "count": 650000 },
+      { "name": "5 star", "count": 3500000 }
+    ]
+  },
+  {
+    "id": 14,
+    "image": "https://i.ibb.co/6bK6x2D/slack.jpg",
+    "title": "Slack: Team Communication",
+    "companyName": "Slack Technologies",
+    "description": "Slack streamlines communication for teams with organized channels, file sharing, and powerful integrations. Collaborate instantly with real-time messaging and voice huddles.",
+    "size": 120,
+    "reviews": 970000,
+    "ratingAvg": 4.5,
+    "downloads": 200000000,
+    "ratings": [
+      { "name": "1 star", "count": 12000 },
+      { "name": "2 star", "count": 14000 },
+      { "name": "3 star", "count": 25000 },
+      { "name": "4 star", "count": 89000 },
+      { "name": "5 star", "count": 820000 }
+    ]
+  },
+  {
+    "id": 15,
+    "image": "https://i.ibb.co/Gs1sN0F/drive.jpg",
+    "title": "Google Drive: Cloud Storage",
+    "companyName": "Google LLC",
+    "description": "Google Drive lets you store, access, and share files securely from any device. Collaborate on Docs, Sheets, and Slides in real time. Backup photos and important documents with ease.",
+    "size": 150,
+    "reviews": 5200000,
+    "ratingAvg": 4.7,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 60000 },
+      { "name": "2 star", "count": 78000 },
+      { "name": "3 star", "count": 150000 },
+      { "name": "4 star", "count": 900000 },
+      { "name": "5 star", "count": 4100000 }
+    ]
+  },
+  {
+    "id": 16,
+    "image": "https://i.ibb.co/yy5rzZj/lightroom.jpg",
+    "title": "Adobe Lightroom: Photo Editor",
+    "companyName": "Adobe Inc.",
+    "description": "Adobe Lightroom provides powerful photo editing tools with cloud sync. Adjust colors, exposure, and details with ease. Perfect for both amateur photographers and professionals.",
+    "size": 125,
+    "reviews": 1100000,
+    "ratingAvg": 4.8,
+    "downloads": 250000000,
+    "ratings": [
+      { "name": "1 star", "count": 19000 },
+      { "name": "2 star", "count": 25000 },
+      { "name": "3 star", "count": 42000 },
+      { "name": "4 star", "count": 210000 },
+      { "name": "5 star", "count": 823000 }
+    ]
+  }
+]

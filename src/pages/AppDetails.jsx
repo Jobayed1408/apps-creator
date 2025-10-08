@@ -11,8 +11,24 @@ const AppDetails = () => {
     const { products, loading } = useProductsData()
     const product = products.find(p => String(p.id) == id)
     // console.log(product);
+
+    const handleAddToWishList = () => {
+        const existingWishlist = JSON.parse(localStorage.getItem('wishlist'));
+        let updatedList = [];
+    
+        if (existingWishlist) {
+            const isDuplicate = existingWishlist.some(p => p.id === product.id);
+            if (isDuplicate) return alert('Already ace');
+            updatedList = [...existingWishlist, product];
+        } else {
+            updatedList = [product];
+        }
+    
+        localStorage.setItem('wishlist', JSON.stringify(updatedList));
+    }; 
+
     const handleButton = () => {
-        if(!installButton) return;
+        if (!installButton) return;
         setInstallButton(false);
         toast.success(`${product.title}  installed successfully! 🎉`, {
             duration: 3000,
@@ -20,6 +36,7 @@ const AppDetails = () => {
         });
     }
 
+    
     if (loading) <p>Loading ...</p>
 
     const { image, title, downloads, ratingAvg, reviews, ratings, size, description } = product || {}
@@ -67,7 +84,7 @@ const AppDetails = () => {
                         </div>
                     </div>
                     <Link
-                        onClick={() => handleButton()}
+                        onClick={(() => {handleButton(); handleAddToWishList()})}
                         to="#"
                         className={`inline-block mt-5 px-6 py-2 rounded-lg font-semibold 
  bg-gradient-to-r from-[#632EE3] to-[#9F62F2] 
