@@ -3,6 +3,9 @@ import { Link, useParams } from 'react-router'
 import useProductsData from '../Hooks/useProductsData';
 import { BarChart } from '@mui/x-charts/BarChart';
 import toast from 'react-hot-toast';
+import icons from "/assets/icon-ratings.png";
+import downloadsIcons from "/assets/icon-downloads.png";
+import reviewIcon from "/assets/icon-review.png";
 
 
 const AppDetails = () => {
@@ -63,7 +66,7 @@ const AppDetails = () => {
                     <hr className='text-gray-300 my-5' />
                     <div className='flex justify-between gap-3 pr-5'>
                         <div className=' gap-1 items-center'>
-                            <img src="/assets/icon-downloads.png " className='h-6 ' alt="" />
+                            <img src={downloadsIcons} className='h-6 ' alt="" />
                             <p>Downloads</p>
                             <p className="text-gray-600 text-2xl font-bold mb-1">
                                 {(downloads / 1000000).toFixed(1)}M
@@ -72,14 +75,14 @@ const AppDetails = () => {
 
 
                         <div className='items-center'>
-                            <img src="/assets/icon-ratings.png" className='h-6' alt="" />
+                            <img src={icons} className='h-6' alt="" />
                             <p>Average ratings</p>
                             <p className=" text-2xl font-bold">
                                 {ratingAvg}
                             </p>
                         </div>
                         <div className=' items-center'>
-                            <img src="/assets/icon-review.png" className='h-6' alt="" />
+                            <img src={reviewIcon} className='h-6' alt="" />
                             <p>Total reviews</p>
                             <p className=" text-2xl font-bold">
                                 {(reviews / 1000)}K

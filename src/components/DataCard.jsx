@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router';
+import icon from '../../assets/icon-downloads.png' 
 
 const DataCard = ({ item }) => {
   return (
@@ -12,14 +13,13 @@ const DataCard = ({ item }) => {
           className="w-full h-50 object-cover p-1  border-b"
         />
 
-
         <div className="p-4 ">
           <h3 className="text-sm font-semibold mb-2">{item.title}</h3>
 
 
           <div className='flex justify-between'>
             <div className='flex gap-1 items-center p-1 rounded-lg'>
-              <img src="/assets/icon-downloads.png " className='h-4' alt="" />
+              <img src={icon} className='h-4' alt="" />
               <p className="text-gray-600 text-sm mb-1">
                 {(item.downloads / 1000000).toFixed(1)}M
               </p>

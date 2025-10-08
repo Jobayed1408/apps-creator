@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link, NavLink } from 'react-router';
 import { FaGithub } from "react-icons/fa";
+import logo from "/assets/logo.png"
 
 
 const Navbar = () => {
@@ -19,14 +20,14 @@ const Navbar = () => {
         <NavLink to={'/apps'}
             className={({ isActive }) =>
                 isActive
-                    ? 'mr-3 font-semibold text-xl text-blue-600 underline' // active styles
-                    : 'mr-3 font-semibold text-xl text-gray-800' // normal styles
+                    ? 'mr-3 font-semibold text-xl text-blue-600 underline' 
+                    : 'mr-3 font-semibold text-xl text-gray-800' 
             }
         >Apps</NavLink>
         <NavLink to={'/installation'} className={({ isActive }) =>
             isActive
-                ? 'mr-3 font-semibold text-xl text-blue-600 underline' // active styles
-                : 'mr-3 font-semibold text-xl text-gray-800' // normal styles
+                ? 'mr-3 font-semibold text-xl text-blue-600 underline' 
+                : 'mr-3 font-semibold text-xl text-gray-800' 
         }>Installation</NavLink>
     </>
     return (
@@ -48,7 +49,7 @@ const Navbar = () => {
                     </div>
                     <div >
                         <Link to='/' className='flex items-center'>
-                            <img src="/assets/logo.png" className='h-[50px] w-[50px]' alt="" />
+                            <img src={logo} className='h-[50px] w-[50px]' alt="" />
                             <p className='text-2xl font-bold'>HERO IO</p>
                         </Link>
                     </div>

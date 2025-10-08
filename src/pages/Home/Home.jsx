@@ -1,7 +1,7 @@
 import React from 'react';
 import { FaGooglePlay } from 'react-icons/fa';
 import { SiAppstore } from 'react-icons/si';
-import { Link, useLoaderData } from 'react-router';
+import { Link } from 'react-router';
 import DataCard from '../../components/DataCard';
 import useProductsData from '../../Hooks/useProductsData';
 import SkeletonLoader from '../../components/SkeletonLoader';
