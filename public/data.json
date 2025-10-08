@@ -1,0 +1,291 @@
+[
+    {
+      "id": 1,
+      "image": "https://i.ibb.co/Zm4SRj3/fittrack.jpg",
+      "title": "FitTrack: Workout & Health",
+      "companyName": "ActiveWell Ltd",
+      "description": "FitTrack is your personal fitness companion designed to help you achieve your health goals. It tracks workouts, sleep, and nutrition while providing personalized recommendations. The app features AI-based calorie tracking and step counting. You can join community challenges and earn badges for consistency. FitTrack seamlessly syncs with smartwatches for real-time updates.",
+      "size": 84,
+      "reviews": 125000,
+      "ratingAvg": 4.7,
+      "downloads": 5000000,
+      "ratings": [
+        { "name": "1 star", "count": 3500 },
+        { "name": "2 star", "count": 4200 },
+        { "name": "3 star", "count": 9800 },
+        { "name": "4 star", "count": 32000 },
+        { "name": "5 star", "count": 76000 }
+      ]
+    },
+    {
+      "id": 2,
+      "image": "https://i.ibb.co/zXzq0nC/learnhub.jpg",
+      "title": "LearnHub: Study Smarter",
+      "companyName": "BrightMind Education",
+      "description": "LearnHub is an all-in-one study platform for students of all ages. It offers video lessons, flashcards, and quizzes to make learning interactive. Users can join study groups, track their progress, and get daily motivation. The app supports offline learning and customizable study plans. LearnHub is ideal for students preparing for exams or self-learners expanding knowledge.",
+      "size": 91,
+      "reviews": 98000,
+      "ratingAvg": 4.5,
+      "downloads": 4300000,
+      "ratings": [
+        { "name": "1 star", "count": 2800 },
+        { "name": "2 star", "count": 4100 },
+        { "name": "3 star", "count": 7300 },
+        { "name": "4 star", "count": 27000 },
+        { "name": "5 star", "count": 57000 }
+      ]
+    },
+    {
+      "id": 3,
+      "image": "https://i.ibb.co/jkDkSt7/foodie.jpg",
+      "title": "FoodieSnap: Recipe Book",
+      "companyName": "TastyWave Co.",
+      "description": "FoodieSnap brings you thousands of delicious recipes from all around the world. You can search by ingredients, cuisine, or dietary preferences. The app provides step-by-step cooking videos and meal planners. It includes calorie information and lets you create grocery lists automatically. Perfect for home cooks, beginners, and food lovers looking for inspiration.",
+      "size": 72,
+      "reviews": 86000,
+      "ratingAvg": 4.4,
+      "downloads": 3900000,
+      "ratings": [
+        { "name": "1 star", "count": 3500 },
+        { "name": "2 star", "count": 4700 },
+        { "name": "3 star", "count": 8400 },
+        { "name": "4 star", "count": 26000 },
+        { "name": "5 star", "count": 44000 }
+      ]
+    },
+    {
+      "id": 4,
+      "image": "https://i.ibb.co/6nmW8Sr/travelgo.jpg",
+      "title": "TravelGo: Explore & Plan",
+      "companyName": "WanderWorld Inc.",
+      "description": "TravelGo makes trip planning effortless and fun. Discover trending destinations, book hotels, and create personalized itineraries. The app uses AI to recommend attractions based on your travel style. Offline maps and expense tracking make your journey smooth. Share your travel stories and get inspiration from global travelers. TravelGo turns dream vacations into reality.",
+      "size": 110,
+      "reviews": 64000,
+      "ratingAvg": 4.6,
+      "downloads": 3100000,
+      "ratings": [
+        { "name": "1 star", "count": 2100 },
+        { "name": "2 star", "count": 3000 },
+        { "name": "3 star", "count": 5800 },
+        { "name": "4 star", "count": 19000 },
+        { "name": "5 star", "count": 34000 }
+      ]
+    },
+    {
+      "id": 5,
+      "image": "https://i.ibb.co/tBJQ5Mg/petcare.jpg",
+      "title": "PawBuddy: Pet Care",
+      "companyName": "HappyTail Studio",
+      "description": "PawBuddy helps you keep your pets healthy and happy. Track vaccinations, schedule vet appointments, and get grooming reminders. The app also identifies pet breeds and provides care tips for each. Its built-in community allows pet owners to share experiences and photos. Whether you own cats, dogs, or exotic pets, PawBuddy makes pet parenting easy.",
+      "size": 64,
+      "reviews": 52000,
+      "ratingAvg": 4.5,
+      "downloads": 2400000,
+      "ratings": [
+        { "name": "1 star", "count": 1800 },
+        { "name": "2 star", "count": 2600 },
+        { "name": "3 star", "count": 4900 },
+        { "name": "4 star", "count": 15500 },
+        { "name": "5 star", "count": 27100 }
+      ]
+    },
+    {
+      "id": 6,
+      "image": "https://i.ibb.co/BCqZt7S/safeguard.jpg",
+      "title": "SafeGuard: Security Lock",
+      "companyName": "CyberNova Labs",
+      "description": "SafeGuard keeps your data and apps secure with advanced encryption. It allows users to lock apps, hide photos, and scan for malware. The app offers fingerprint protection and an intruder selfie feature. You can monitor permissions and get privacy alerts instantly. SafeGuard ensures your digital life stays protected and private at all times.",
+      "size": 58,
+      "reviews": 112000,
+      "ratingAvg": 4.8,
+      "downloads": 7200000,
+      "ratings": [
+        { "name": "1 star", "count": 3000 },
+        { "name": "2 star", "count": 3600 },
+        { "name": "3 star", "count": 8100 },
+        { "name": "4 star", "count": 30000 },
+        { "name": "5 star", "count": 67500 }
+      ]
+    },
+    {
+      "id": 7,
+      "image": "https://i.ibb.co/qspKMP1/moneywise.jpg",
+      "title": "MoneyWise: Expense Tracker",
+      "companyName": "SmartFinance Apps",
+      "description": "MoneyWise helps you manage your finances with ease. It automatically categorizes your expenses and provides detailed monthly reports. You can set budgets, track bills, and visualize spending through charts. The app supports multi-currency and cloud sync options. With AI-based insights, MoneyWise guides you toward better savings and smarter decisions.",
+      "size": 69,
+      "reviews": 134000,
+      "ratingAvg": 4.6,
+      "downloads": 6800000,
+      "ratings": [
+        { "name": "1 star", "count": 4100 },
+        { "name": "2 star", "count": 5100 },
+        { "name": "3 star", "count": 9100 },
+        { "name": "4 star", "count": 32000 },
+        { "name": "5 star", "count": 83000 }
+      ]
+    },
+    {
+      "id": 8,
+      "image": "https://i.ibb.co/nDdpR5R/sleepwell.jpg",
+      "title": "SleepWell: Relax & Track",
+      "companyName": "DreamSync Studio",
+      "description": "SleepWell improves your sleep through guided meditations, relaxing sounds, and smart tracking. It analyzes your sleep cycles and provides personalized suggestions. The app includes white noise, bedtime stories, and breathing exercises. Its AI detects snoring and sleep interruptions. With daily insights, SleepWell helps you wake up refreshed and energetic.",
+      "size": 82,
+      "reviews": 79000,
+      "ratingAvg": 4.7,
+      "downloads": 3100000,
+      "ratings": [
+        { "name": "1 star", "count": 2100 },
+        { "name": "2 star", "count": 2500 },
+        { "name": "3 star", "count": 6200 },
+        { "name": "4 star", "count": 19000 },
+        { "name": "5 star", "count": 49200 }
+      ]
+    },
+    {
+      "id": 9,
+      "image": "https://i.ibb.co/zsbncjk/bookmate.jpg",
+      "title": "BookMate: Read & Listen",
+      "companyName": "WordFlow Apps",
+      "description": "BookMate is a digital reading platform offering thousands of ebooks and audiobooks. Users can save favorites, read offline, and switch between reading and listening modes. The app personalizes recommendations based on your interests. BookMate’s clean design and dark mode make reading comfortable day or night. A must-have for book lovers everywhere.",
+      "size": 88,
+      "reviews": 93000,
+      "ratingAvg": 4.5,
+      "downloads": 4200000,
+      "ratings": [
+        { "name": "1 star", "count": 3100 },
+        { "name": "2 star", "count": 3900 },
+        { "name": "3 star", "count": 7200 },
+        { "name": "4 star", "count": 27000 },
+        { "name": "5 star", "count": 51800 }
+      ]
+    },
+    {
+      "id": 10,
+      "image": "https://i.ibb.co/fn9MWXZ/weatherpro.jpg",
+      "title": "WeatherPro 360",
+      "companyName": "SkyTrackers Tech",
+      "description": "WeatherPro 360 gives you accurate forecasts, radar maps, and severe weather alerts. It provides real-time temperature, air quality, and UV index data. You can customize widgets and track multiple cities worldwide. The app’s AI weather assistant provides travel tips based on conditions. Whether it’s rain or shine, WeatherPro keeps you prepared.",
+      "size": 60,
+      "reviews": 87000,
+      "ratingAvg": 4.6,
+      "downloads": 5000000,
+      "ratings": [
+        { "name": "1 star", "count": 2900 },
+        { "name": "2 star", "count": 3500 },
+        { "name": "3 star", "count": 6800 },
+        { "name": "4 star", "count": 23000 },
+        { "name": "5 star", "count": 50800 }
+      ]
+    },
+    {
+      "id": 11,
+      "image": "https://i.ibb.co/NFSVr0J/langify.jpg",
+      "title": "Langify: Language Learning",
+      "companyName": "GlobalMind Studio",
+      "description": "Langify is your ultimate language learning assistant. It combines interactive lessons, AI chatbots, and pronunciation training. Users can practice with native speakers and earn rewards for consistency. The app offers over 40 languages and tracks your daily progress. Langify makes mastering a new language fun, personalized, and efficient.",
+      "size": 103,
+      "reviews": 115000,
+      "ratingAvg": 4.8,
+      "downloads": 8900000,
+      "ratings": [
+        { "name": "1 star", "count": 4000 },
+        { "name": "2 star", "count": 4800 },
+        { "name": "3 star", "count": 8700 },
+        { "name": "4 star", "count": 31000 },
+        { "name": "5 star", "count": 66500 }
+      ]
+    },
+    {
+      "id": 12,
+      "image": "https://i.ibb.co/jrDN2C9/musicflow.jpg",
+      "title": "MusicFlow: Stream & Discover",
+      "companyName": "TuneLabs Inc.",
+      "description": "MusicFlow lets you stream your favorite songs and discover new artists every day. It features curated playlists, mood-based radio, and offline downloads. The app learns your taste and personalizes recommendations. With high-quality audio and a sleek interface, it’s perfect for all music lovers. MusicFlow brings rhythm to your daily life.",
+      "size": 95,
+      "reviews": 210000,
+      "ratingAvg": 4.7,
+      "downloads": 15000000,
+      "ratings": [
+        { "name": "1 star", "count": 7200 },
+        { "name": "2 star", "count": 8200 },
+        { "name": "3 star", "count": 12400 },
+        { "name": "4 star", "count": 45000 },
+        { "name": "5 star", "count": 137200 }
+      ]
+    },
+    {
+      "id": 13,
+      "image": "https://i.ibb.co/1XbR0zj/focusmate.jpg",
+      "title": "FocusMate: Productivity Timer",
+      "companyName": "MindWorks Digital",
+      "description": "FocusMate helps you stay productive with the Pomodoro technique. It allows customizable work sessions and detailed time reports. The app blocks distractions and motivates you through focus challenges. Integration with Google Tasks makes it perfect for professionals and students. FocusMate is your digital accountability partner for better results every day.",
+      "size": 54,
+      "reviews": 62000,
+      "ratingAvg": 4.5,
+      "downloads": 2700000,
+      "ratings": [
+        { "name": "1 star", "count": 1900 },
+        { "name": "2 star", "count": 2300 },
+        { "name": "3 star", "count": 5200 },
+        { "name": "4 star", "count": 16000 },
+        { "name": "5 star", "count": 36600 }
+      ]
+    },
+    {
+      "id": 14,
+      "image": "https://i.ibb.co/6bK6x2D/cleanmax.jpg",
+      "title": "CleanMax: Phone Booster",
+      "companyName": "TechOptimize Labs",
+      "description": "CleanMax keeps your Android device fast and smooth. It clears junk files, optimizes RAM, and improves battery performance. The app includes CPU cooling and real-time temperature monitoring. You can schedule automatic cleaning for better performance. CleanMax is lightweight, user-friendly, and trusted by millions for mobile optimization.",
+      "size": 48,
+      "reviews": 187000,
+      "ratingAvg": 4.4,
+      "downloads": 12000000,
+      "ratings": [
+        { "name": "1 star", "count": 5800 },
+        { "name": "2 star", "count": 6700 },
+        { "name": "3 star", "count": 9800 },
+        { "name": "4 star", "count": 44000 },
+        { "name": "5 star", "count": 121700 }
+      ]
+    },
+    {
+      "id": 15,
+      "image": "https://i.ibb.co/Gs1sN0F/mindzone.jpg",
+      "title": "MindZone: Meditation & Calm",
+      "companyName": "Serenity Apps",
+      "description": "MindZone brings peace to your mind with guided meditations, relaxing sounds, and daily mindfulness practices. It includes sleep music, focus modes, and stress relief exercises. The app tracks your mental health journey and provides reminders for calm breaks. MindZone’s minimal design makes it ideal for anyone seeking balance and clarity.",
+      "size": 78,
+      "reviews": 101000,
+      "ratingAvg": 4.7,
+      "downloads": 5200000,
+      "ratings": [
+        { "name": "1 star", "count": 2600 },
+        { "name": "2 star", "count": 3400 },
+        { "name": "3 star", "count": 7300 },
+        { "name": "4 star", "count": 22000 },
+        { "name": "5 star", "count": 65800 }
+      ]
+    },
+    {
+      "id": 16,
+      "image": "https://i.ibb.co/yy5rzZj/greenlife.jpg",
+      "title": "GreenLife: Plant Care",
+      "companyName": "EcoGrow Apps",
+      "description": "GreenLife helps you take care of your plants like a pro. You can identify plant species, get watering reminders, and diagnose problems using photo recognition. The app also offers growth tracking with weekly tips for better care. Its AI advisor detects light and humidity levels through your phone sensors. GreenLife is perfect for both new plant lovers and experienced gardeners.",
+      "size": 66,
+      "reviews": 77000,
+      "ratingAvg": 4.6,
+      "downloads": 2600000,
+      "ratings": [
+        { "name": "1 star", "count": 2500 },
+        { "name": "2 star", "count": 3200 },
+        { "name": "3 star", "count": 6400 },
+        { "name": "4 star", "count": 20000 },
+        { "name": "5 star", "count": 45000 }
+      ]
+    }
+  ]
+  
