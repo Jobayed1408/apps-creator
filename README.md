@@ -30,5 +30,14 @@ It’s designed with a smooth user experience, elegant UI, and responsive layout
 
 ---
 
-## 📂 Folder Structure
+## 🌟 Future Functionalities
+
+- 🧩 User Authentication – Allow users to register and log in to save data permanently
+- 💬 User Reviews – Users can post and view reviews for apps
+- ⭐ Dynamic Rating System – Users can rate apps and see average ratings update live
+- 🔍 Search & Filter – Quickly find apps based on name, category, or rating
+- 🖼️ App Upload Feature – Allow developers to submit new apps
+- 📱 PWA Support – Installable Progressive Web App experience
+- ☁️ Cloud Storage – Move wishlist data from LocalStorage to database
+- 🌐 Multi-language Support – Add Bangla/English toggle for wider audience
 
