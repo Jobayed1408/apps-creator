@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router';
 import icon from '../../assets/icon-downloads.png' 
+import ratingImg from "/assets/icon-ratings.png"
 
 const DataCard = ({ item }) => {
   return (
@@ -27,7 +28,7 @@ const DataCard = ({ item }) => {
 
 
             <div className='bg-red-100 text-red-500 flex items-center p-1 rounded-lg'>
-              <img src="/assets/icon-ratings.png" className='h-4' alt="" />
+              <img src={ratingImg} className='h-4' alt="" />
               <p className=" text-sm">
                 {item.ratingAvg}
               </p>
