@@ -5,6 +5,7 @@ import { Link } from 'react-router';
 import DataCard from '../../components/DataCard';
 import useProductsData from '../../Hooks/useProductsData';
 import SkeletonLoader from '../../components/SkeletonLoader';
+import hero from "/assets/hero.png"
 
 const Home = () => {
 
@@ -36,7 +37,7 @@ const Home = () => {
 
                     </button>
                 </div>
-                <img src="/assets/hero.png" className='mt-10' alt="" />
+                <img src={hero} className='mt-10' alt="" />
             </div>
 
             {/* trusted part  */}
