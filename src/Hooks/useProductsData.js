@@ -13,7 +13,7 @@ const useProductsData = () => {
 
     useEffect(() => {
         setLoading(true)
-        axios('../data.json').
+        axios('/data.json').
         then(res => setProducts(res.data)).
         catch(err => setError(err)).
         finally(()=> setLoading(false))
