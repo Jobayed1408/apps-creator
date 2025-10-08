@@ -18,7 +18,10 @@ const AppDetails = () => {
     
         if (existingWishlist) {
             const isDuplicate = existingWishlist.some(p => p.id === product.id);
-            if (isDuplicate) return alert('Already ace');
+            if (isDuplicate) return toast.success(`"${product.title}" already installed! `, {
+                duration: 3000,
+                position: 'top-center',
+            });
             updatedList = [...existingWishlist, product];
         } else {
             updatedList = [product];
@@ -41,7 +44,7 @@ const AppDetails = () => {
 
     const { image, title, downloads, ratingAvg, reviews, ratings, size, description } = product || {}
 
-    // console.log(id);
+
     return (
         <div>
             <div className="flex gap-5 py-3 flex-col md:flex-row w-full rounded-lg hover:shadow-lg transition overflow-hidden my-5">

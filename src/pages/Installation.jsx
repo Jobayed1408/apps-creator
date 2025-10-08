@@ -1,4 +1,5 @@
-import React, { useDebugValue, useEffect, useState } from 'react';
+import React, {  useEffect, useState } from 'react';
+import {  toast } from 'react-hot-toast';
 
 const Installation = () => {
   const [savedList, setSavedList] = useState([])
@@ -9,11 +10,13 @@ const Installation = () => {
     if (savedListData) setSavedList(savedListData)
   }, [])
 
-  const handleUninstall = (id) => {
+const handleUninstall = (id) => {
+    const uninstallApp =savedList.find(app => app.id === id)
+    toast.success(`${uninstallApp.title} app succesfully uninstalled`);
     const updateList = savedList.filter(app => app.id !== id)
     setSavedList(updateList)
     localStorage.setItem('wishlist', JSON.stringify(updateList))
-    console.log(updateList.length);
+
 
   }
 
@@ -34,7 +37,6 @@ const Installation = () => {
   return (
 
     <div className="max-w-5xl mx-auto px-4 py-10">
-      {/* Header */}
       <div className="text-center mb-8 border border-dotted border-gray-400 rounded-md py-6">
         <h1 className="text-3xl font-bold text-gray-800">Your Installed Apps</h1>
         <p className="text-gray-500 mt-1">

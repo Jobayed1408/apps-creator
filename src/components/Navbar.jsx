@@ -6,9 +6,28 @@ import { FaGithub } from "react-icons/fa";
 const Navbar = () => {
 
     const apps = <>
-        <NavLink to={'/'} className='mr-3 font-semibold text-xl'>Home</NavLink>
-        <NavLink to={'/apps'} className='mr-3 font-semibold text-xl'>Apps</NavLink>
-        <NavLink to={'/installation'} className='mr-3 font-semibold text-xl'>Installation</NavLink>
+        <NavLink
+            to="/"
+            className={({ isActive }) =>
+                isActive
+                    ? 'mr-3 font-semibold text-xl text-blue-600 underline'
+                    : 'mr-3 font-semibold text-xl text-gray-800'
+            }
+        >
+            Home
+        </NavLink>
+        <NavLink to={'/apps'}
+            className={({ isActive }) =>
+                isActive
+                    ? 'mr-3 font-semibold text-xl text-blue-600 underline' // active styles
+                    : 'mr-3 font-semibold text-xl text-gray-800' // normal styles
+            }
+        >Apps</NavLink>
+        <NavLink to={'/installation'} className={({ isActive }) =>
+            isActive
+                ? 'mr-3 font-semibold text-xl text-blue-600 underline' // active styles
+                : 'mr-3 font-semibold text-xl text-gray-800' // normal styles
+        }>Installation</NavLink>
     </>
     return (
         <div className="   bg-base-100 py-3">
@@ -40,21 +59,22 @@ const Navbar = () => {
                     </ul>
                 </div>
                 <div className="navbar-end ">
-                    <button className="flex items-center gap-1 px-5 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white py-3 font-bold rounded-xl shadow-md hover:scale-105 transition">
+                    <a
+                    className="flex items-center gap-1 px-5 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white py-3 font-bold rounded-xl shadow-md hover:scale-105 transition"
+                        href="https://github.com/Jobayed1408"
+                        target="_blank">
                         <FaGithub size={20} />
-                        <a
-                            href="https://github.com/Jobayed1408"
-                            target="_blank"
-                            
-                            
-                        >
-                            Contribute
-                        </a>
-                    </button>
+                    <button >
 
-                </div>
+
+                        
+                        Contribute
+                    </button>
+                </a>
+
             </div>
         </div>
+        </div >
     );
 };
 

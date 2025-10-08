@@ -21,7 +21,7 @@ const AllApps = () => {
     // const featuredProducts = products.slice(0, 6)
     return (
         <div className="mt-10 pb-10">
-            {/* Header Section */}
+            
             <div className="text-center mb-10">
                 <h1 className="text-4xl font-bold">Our All Applications</h1>
                 <p className="text-lg mt-4 text-gray-600">
