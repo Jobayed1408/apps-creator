@@ -14,11 +14,6 @@ const AllApps = () => {
             product.title.toLocaleLowerCase().includes(term)
         )
         : products
-
-    // console.log("Search Term:", searchedProducts.length);
-    // console.log("Filtered Products:", searchedProducts);
-
-    // const featuredProducts = products.slice(0, 6)
     return (
         <div className="mt-10 pb-10">
             

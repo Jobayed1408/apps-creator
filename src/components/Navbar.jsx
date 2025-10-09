@@ -65,7 +65,7 @@ const Navbar = () => {
                         href="https://github.com/Jobayed1408"
                         target="_blank">
                         <FaGithub size={20} />
-                    <button >
+                    <button className='cursor-pointer'>
 
 
                         

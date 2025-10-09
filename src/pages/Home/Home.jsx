@@ -42,22 +42,22 @@ const Home = () => {
 
             {/* trusted part  */}
 
-            <div className="w-full h-64 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] flex flex-col items-center justify-center text-white text-2xl font-bold">
-                <h1 className='text-4xl my-5'>Trusted by Millions, Built for You</h1>
-                <div className='flex flex-col md:flex-row gap-5 '>
-                    <div className='text-center'>
-                        <p className='text-sm text-white mt-5'>Total Downloads</p>
-                        <h1 className='text-4xl text-white mt-5'>29.6M</h1>
+            <div className="w-full pb-5 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] flex flex-col items-center justify-center text-white text-2xl font-bold">
+                <h1 className='text-2xl  md:text-4xl my-5'>Trusted by Millions, Built for You</h1>
+                <div className='flex flex-col md:flex-row gap-5 md:gap-15 '>
+                    <div className='text-center border md:border-0 p-5 rounded-3xl'>
+                        <p className='text-xl md:text-sm text-white mt-5'>Total Downloads</p>
+                        <h1 className='text-2xl  md:text-4xl text-white mt-5'>29.6M</h1>
                         <p className='text-sm text-white mt-5'>21% more than last month</p>
                     </div>
-                    <div className='text-center'>
-                        <h1 className='text-sm text-white mt-5'>Total Reviews</h1>
-                        <h1 className='text-4xl text-white mt-5'>906K</h1>
+                    <div className='text-center border md:border-0 p-5 rounded-3xl'>
+                        <h1 className='text-xl md:text-sm text-white mt-5'>Total Reviews</h1>
+                        <h1 className='text-2xl  md:text-4xl text-white mt-5'>906K</h1>
                         <h1 className='text-sm text-white mt-5'>49% more than last month</h1>
                     </div>
-                    <div className='text-center'>
-                        <h1 className='text-sm text-white mt-5'>Active Apps</h1>
-                        <h1 className='text-4xl text-white mt-5'>132+</h1>
+                    <div className='text-center border md:border-0 p-5 rounded-3xl'>
+                        <h1 className='text-xl md:text-sm text-white mt-5'>Active Apps</h1>
+                        <h1 className='text-2xl  md:text-4xl text-white mt-5'>132+</h1>
                         <h1 className='text-sm text-white mt-5'>21% more than last month</h1>
                     </div>
                 </div>
